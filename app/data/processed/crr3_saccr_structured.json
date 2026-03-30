@@ -1,0 +1,2355 @@
+{
+    "metadata": {
+        "source": "PRA_CRR3_SACCR",
+        "retrieved_at": "2026-02-26T10:37:59.333460",
+        "total_articles": 36
+    },
+    "articles": [
+        {
+            "source_id": "PRA_CRR3_SACCR",
+            "regulation": "CRR3",
+            "article_number": "271",
+            "article_title": "Article 271 Determination of the Exposure Value",
+            "source_url": "https://www.prarulebook.co.uk/pra-rules/counterparty-credit-risk-crr/13-02-2026",
+            "effective_date": "13-02-2026",
+            "version_hash": "45f9d4246737527c40062fd71f74388e08d061e491230f83ed627a3f34ca9170",
+            "clauses": [
+                {
+                    "clause_id": "271_1",
+                    "text": "[Note: Article 271 remains in theCRR]",
+                    "contains_conditional": false,
+                    "obligations": []
+                }
+            ],
+            "change_status": "unchanged"
+        },
+        {
+            "source_id": "PRA_CRR3_SACCR",
+            "regulation": "CRR3",
+            "article_number": "272",
+            "article_title": "Article 272 Definitions",
+            "source_url": "https://www.prarulebook.co.uk/pra-rules/counterparty-credit-risk-crr/13-02-2026",
+            "effective_date": "13-02-2026",
+            "version_hash": "6bcb7d4fa8e434e48d5ca0a232cc1b23132ba70ef6ed8c605c6d70f70e38f21e",
+            "clauses": [
+                {
+                    "clause_id": "272_1",
+                    "text": "[Note: Article 272 (1), (2), (3), (4), (7), (9), (10), (11), and (13) to (25) remain in theCRR. Article 272 (6), (8), (12), and (26) are set out above at rule1.2. Article 272 (5) has been deleted]",
+                    "contains_conditional": false,
+                    "obligations": []
+                }
+            ],
+            "change_status": "unchanged"
+        },
+        {
+            "source_id": "PRA_CRR3_SACCR",
+            "regulation": "CRR3",
+            "article_number": "273",
+            "article_title": "Article 273 Methods for Calculating the Exposure Value",
+            "source_url": "https://www.prarulebook.co.uk/pra-rules/counterparty-credit-risk-crr/13-02-2026",
+            "effective_date": "13-02-2026",
+            "version_hash": "96414458613c331fdc24fa344c7d16efc817dab4fc2024149e75eb0d19e742c2",
+            "clauses": [
+                {
+                    "clause_id": "273_1",
+                    "text": "Institutions shall calculate the exposure value for the contracts listed in Annex II of theCRRon the basis of one of the methods set out inSections 3to 6 in accordance with this Article.",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "Institutions shall calculate the exposure value for the contracts listed in Annex II of theCRRon the basis of one of the methods set out inSections 3to 6 in accordance with this Article.",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "273_2",
+                    "text": "An institution which does not meet the conditions set out inArticle 273a(1)shall not use the method set out inSection 4. An institution which does not meet the conditions set out inArticle 273a(2)shall not use the method set out inSection 5.",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "An institution which does not meet the conditions set out inArticle 273a(1)shall not use the method set out inSection 4. An institution which does not meet the conditions set out inArticle 273a(2)shall not use the method set out inSection 5.",
+                            "obligation_type": "GENERAL"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "273_3",
+                    "text": "Institutions may use in combination the methods set out inSections 3to 6 on a permanent basis within a group. A single institution shall not use in combination the methods set out inSections 3to 6 on a permanent basis.",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "Institutions may use in combination the methods set out inSections 3to 6 on a permanent basis within a group. A single institution shall not use in combination the methods set out inSections 3to 6 on a permanent basis.",
+                            "obligation_type": "GENERAL"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "273_4",
+                    "text": "Where permitted by the competent authorities in accordance with Article 283(1) and (2), an institution may determine the exposure value for the following items using the Internal Model Method set out in Section 6:",
+                    "contains_conditional": true,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "273_5",
+                    "text": "When an institution purchases protection through a credit derivative against a non-trading book exposure or against a counterparty risk exposure, it may calculate its own funds requirement for the hedged exposure in accordance with either of the following:",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "273_6",
+                    "text": "The exposure value for CCR for those credit derivatives shall be zero, unless an institution applies the approach in point (h)(ii) of Article 299(2).",
+                    "contains_conditional": true,
+                    "obligations": [
+                        {
+                            "obligation_text": "The exposure value for CCR for those credit derivatives shall be zero, unless an institution applies the approach in point (h)(ii) of Article 299(2).",
+                            "obligation_type": "GENERAL"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "273_7",
+                    "text": "Notwithstandingparagraph 3, an institution may choose consistently to include for the purposes of calculating own funds requirements for counterparty credit risk all credit derivatives not included in the trading book and purchased as protection against a non-trading book exposure or against a counterparty credit risk exposure where the credit protection is recognised under theCRR.",
+                    "contains_conditional": true,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "273_8",
+                    "text": "Where credit default swaps sold by an institution are treated by an institution as credit protection provided by that institution and are subject to own funds requirement for credit risk of the underlying for the full notional amount, their exposure value for the purposes of CCR in the non-trading book shall be zero.",
+                    "contains_conditional": true,
+                    "obligations": [
+                        {
+                            "obligation_text": "Where credit default swaps sold by an institution are treated by an institution as credit protection provided by that institution and are subject to own funds requirement for credit risk of the underlying for the full notional amount, their exposure value for the purposes of CCR in the non-trading book shall be zero.",
+                            "obligation_type": "GENERAL"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "273_9",
+                    "text": "Under the methods set out inSections 3to 6, the exposure value for a given counterparty shall be equal to the sum of the exposure values calculated for each netting set with that counterparty.",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "Under the methods set out inSections 3to 6, the exposure value for a given counterparty shall be equal to the sum of the exposure values calculated for each netting set with that counterparty.",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "273_10",
+                    "text": "By way of derogation from the first subparagraph, where one margin agreement applies to multiple netting sets with that counterparty and the institution is using one of the methods set out inSections 3to 6 to calculate the exposure value of those netting sets, the exposure value shall be calculated in accordance with the relevant Section.",
+                    "contains_conditional": true,
+                    "obligations": [
+                        {
+                            "obligation_text": "By way of derogation from the first subparagraph, where one margin agreement applies to multiple netting sets with that counterparty and the institution is using one of the methods set out inSections 3to 6 to calculate the exposure value of those netting sets, the exposure value shall be calculated in accordance with the relevant Section.",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "273_11",
+                    "text": "For a given counterparty, the exposure value for a given netting set of OTC derivative instruments listed in Annex II of theCRRcalculated in accordance with this Chapter shall be the greater of zero and the difference between the sum of exposure values across all netting sets with the counterparty and the sum of credit valuation adjustments for that counterparty being recognised by the institution as an incurred write-down. The credit valuation adjustments shall be calculated without taking into account any offsetting debit value adjustment attributed to the own credit risk of the firm that has been already excluded from own funds under Article 33(1).",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "For a given counterparty, the exposure value for a given netting set of OTC derivative instruments listed in Annex II of theCRRcalculated in accordance with this Chapter shall be the greater of zero and the difference between the sum of exposure values across all netting sets with the counterparty and the sum of credit valuation adjustments for that counterparty being recognised by the institution as an incurred write-down. The credit valuation adjustments shall be calculated without taking into account any offsetting debit value adjustment attributed to the own credit risk of the firm that has been already excluded from own funds under Article 33(1).",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "273_12",
+                    "text": "In calculating the exposure value in accordance with the methods set out inSections 3,4and5, institutions may treat two OTC derivative contracts included in the same netting agreement that are perfectly matching as if they were a single contract with a notional principal equal to zero.",
+                    "contains_conditional": true,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "273_13",
+                    "text": "For the purposes of the first subparagraph, two OTC derivative contracts are perfectly matching when they meet all the following conditions:",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "273_14",
+                    "text": "Institutions shall determine the exposure value for exposures arising from long settlement transactions by any of the methods set out inSections 3to 6 of this Chapter, regardless of which method the institution has chosen for treating OTC derivatives and repurchase transactions, securities or commodities lending or borrowing transactions, and margin lending transactions. In calculating the own funds requirements for long settlement transactions, an institution that uses the approach set out inChapter 3may assign the risk weights under the approach set out inChapter 2on a permanent basis and irrespective of the materiality of such positions.",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "Institutions shall determine the exposure value for exposures arising from long settlement transactions by any of the methods set out inSections 3to 6 of this Chapter, regardless of which method the institution has chosen for treating OTC derivatives and repurchase transactions, securities or commodities lending or borrowing transactions, and margin lending transactions. In calculating the own funds requirements for long settlement transactions, an institution that uses the approach set out inChapter 3may assign the risk weights under the approach set out inChapter 2on a permanent basis and irrespective of the materiality of such positions.",
+                            "obligation_type": "GENERAL"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "273_15",
+                    "text": "For the methods set out inSections 3to 6 of this Chapter, institutions shall treat transactions where Specific Wrong-Way risk has been identified in accordance with Article 291(2), (4), (5) and (6).",
+                    "contains_conditional": true,
+                    "obligations": [
+                        {
+                            "obligation_text": "For the methods set out inSections 3to 6 of this Chapter, institutions shall treat transactions where Specific Wrong-Way risk has been identified in accordance with Article 291(2), (4), (5) and (6).",
+                            "obligation_type": "GENERAL"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "273_16",
+                    "text": "[Note: This rule corresponds to Article 273 of theCRRas it applied immediately before revocation by theTreasury.]",
+                    "contains_conditional": false,
+                    "obligations": []
+                }
+            ],
+            "change_status": "unchanged"
+        },
+        {
+            "source_id": "PRA_CRR3_SACCR",
+            "regulation": "CRR3",
+            "article_number": "273a",
+            "article_title": "Article 273a Conditions for Using Simplified Methods for Calculating the Exposure Value",
+            "source_url": "https://www.prarulebook.co.uk/pra-rules/counterparty-credit-risk-crr/13-02-2026",
+            "effective_date": "13-02-2026",
+            "version_hash": "f0cb2f1d3b4b18887b6f3fe920466c6ed365ba54b7f36df10d65ed13f89cbe9a",
+            "clauses": [
+                {
+                    "clause_id": "273a_1",
+                    "text": "Subject to the restriction set out inArticle 273b(2), an institution may calculate the exposure value of its derivative positions in accordance with the method set out inSection 4, provided that the size of its on- and off-balance-sheet derivative business is equal to or less than both of the following thresholds on the basis of an assessment carried out on a monthly basis using the data as of the last day of themonth:",
+                    "contains_conditional": true,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "273a_2",
+                    "text": "Subject to the restriction set out inArticle 273b(2), an institution may calculate the exposure value of its derivative positions in accordance with the method set out inSection 5, provided that the size of its on- and off-balance-sheet derivative business is equal to or less than both of the following thresholds on the basis of an assessment carried out on a monthly basis using the data as of the last day of themonth:",
+                    "contains_conditional": true,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "273a_3",
+                    "text": "For the purposes ofparagraphs 1and2,institutions shall calculate the size of their on- and off-balance-sheet derivative business on the basis of data as of the last day of eachmonthin accordance with the following requirements:",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "For the purposes ofparagraphs 1and2,institutions shall calculate the size of their on- and off-balance-sheet derivative business on the basis of data as of the last day of eachmonthin accordance with the following requirements:",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "273a_4",
+                    "text": "By way of derogation fromparagraph 1or2, as applicable, where the derivative business on a consolidated basis does not exceed the thresholds set out inparagraph 1or2, as applicable, an institution which is included in the consolidation and which would have to apply the method set out inSection 3or4because it exceeds those thresholds on an individual basis, may, subject to the approval of competent authorities, instead choose to apply the method that would apply on a consolidated basis.",
+                    "contains_conditional": true,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "273a_5",
+                    "text": "[Note: This is a permission under section 144G ofFSMAto which Part 8 of theCapital Requirements Regulationsapplies]",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "273a_6",
+                    "text": "Institutions shall notify the competent authorities of the methods set out inSection 4or5that they use, or cease to use, as applicable, to calculate the exposure value of their derivative positions.",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "Institutions shall notify the competent authorities of the methods set out inSection 4or5that they use, or cease to use, as applicable, to calculate the exposure value of their derivative positions.",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "273a_7",
+                    "text": "Institutions shall not enter into a derivative transaction or buy or sell a derivative instrument for the sole purpose of complying with any of the conditions set out inparagraphs 1and2during the monthly assessment.",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "Institutions shall not enter into a derivative transaction or buy or sell a derivative instrument for the sole purpose of complying with any of the conditions set out inparagraphs 1and2during the monthly assessment.",
+                            "obligation_type": "GENERAL"
+                        }
+                    ]
+                }
+            ],
+            "change_status": "unchanged"
+        },
+        {
+            "source_id": "PRA_CRR3_SACCR",
+            "regulation": "CRR3",
+            "article_number": "273b",
+            "article_title": "Article 273b Non-Compliance with the Conditions for Using Simplified Methods for Calculating the Exposure Value of Derivatives",
+            "source_url": "https://www.prarulebook.co.uk/pra-rules/counterparty-credit-risk-crr/13-02-2026",
+            "effective_date": "13-02-2026",
+            "version_hash": "b325bcc7f91b9d0e9cfb401e3d28800f4170ecc5c28b39eed217e766c9635ffc",
+            "clauses": [
+                {
+                    "clause_id": "273b_1",
+                    "text": "An institution that no longer meets one or more of the conditions set out inArticle 273a(1)or(2)shall immediately notify the competent authority thereof.",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "An institution that no longer meets one or more of the conditions set out inArticle 273a(1)or(2)shall immediately notify the competent authority thereof.",
+                            "obligation_type": "GENERAL"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "273b_2",
+                    "text": "An institution shall cease to calculate the exposure values of its derivative positions in accordance withSection 4or5, as applicable, within sixmonthsof one of the following occurring:",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "An institution shall cease to calculate the exposure values of its derivative positions in accordance withSection 4or5, as applicable, within sixmonthsof one of the following occurring:",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "273b_3",
+                    "text": "Where an institution has ceased to calculate the exposure values of its derivative positions in accordance withSection 4or5, as applicable, it shall only be permitted to resume calculating the exposure value of its derivative positions as set out inSection 4or5where it demonstrates to the competent authority that all the conditions set out inArticle 273a(1)or(2)have been met for an uninterrupted period of one year.",
+                    "contains_conditional": true,
+                    "obligations": [
+                        {
+                            "obligation_text": "Where an institution has ceased to calculate the exposure values of its derivative positions in accordance withSection 4or5, as applicable, it shall only be permitted to resume calculating the exposure value of its derivative positions as set out inSection 4or5where it demonstrates to the competent authority that all the conditions set out inArticle 273a(1)or(2)have been met for an uninterrupted period of one year.",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "273b_4",
+                    "text": "[Note: This is a permission under section 144G and 192XC ofFSMAto which Part 8 of theCapital Requirements Regulationsapplies]",
+                    "contains_conditional": false,
+                    "obligations": []
+                }
+            ],
+            "change_status": "unchanged"
+        },
+        {
+            "source_id": "PRA_CRR3_SACCR",
+            "regulation": "CRR3",
+            "article_number": "274",
+            "article_title": "Article 274 Exposure Value",
+            "source_url": "https://www.prarulebook.co.uk/pra-rules/counterparty-credit-risk-crr/13-02-2026",
+            "effective_date": "13-02-2026",
+            "version_hash": "11d234daafa92865dcb4155ce73be896e75e79990fcb64505080ff592ec56f29",
+            "clauses": [
+                {
+                    "clause_id": "274_1",
+                    "text": "An institution may calculate a single exposure value at netting set level for all the transactions covered by a contractual netting agreement where all the following conditions are met:",
+                    "contains_conditional": true,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "274_2",
+                    "text": "Where any of the conditions set out in the first subparagraph are not met, the institution shall treat each transaction as if it was its own netting set.",
+                    "contains_conditional": true,
+                    "obligations": [
+                        {
+                            "obligation_text": "Where any of the conditions set out in the first subparagraph are not met, the institution shall treat each transaction as if it was its own netting set.",
+                            "obligation_type": "GENERAL"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "274_3",
+                    "text": "Institutions shall calculate the exposure value of a netting set under the standardised approach for counterparty credit risk as follows:",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "Institutions shall calculate the exposure value of a netting set under the standardised approach for counterparty credit risk as follows:",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "274_4",
+                    "text": "Exposure value =  \u03b1  \u00b7 (RC + PFE)",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "274_5",
+                    "text": "RC = the replacement cost calculated in accordance withArticle 275; and",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "274_6",
+                    "text": "PFE   = the potential future exposure calculated in accordance withArticle 278;",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "274_7",
+                    "text": "The exposure value of a netting set that is subject to a contractual margin agreement shall be capped at the exposure value of the same netting set not subject to any form of margin agreement.",
+                    "contains_conditional": true,
+                    "obligations": [
+                        {
+                            "obligation_text": "The exposure value of a netting set that is subject to a contractual margin agreement shall be capped at the exposure value of the same netting set not subject to any form of margin agreement.",
+                            "obligation_type": "GENERAL"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "274_8",
+                    "text": "Where multiple margin agreements apply to the same netting set, institutions shall calculate the replacement cost of the netting set in accordance withArticle 275(2)for margined transactions. The potential future exposure of the netting set shall be calculated in accordance withArticle 278with the modification that AggAddOn shall be set equal to the sum of AggAddOn across each sub-netting set, with sub-netting sets constructed as follows:",
+                    "contains_conditional": true,
+                    "obligations": [
+                        {
+                            "obligation_text": "Where multiple margin agreements apply to the same netting set, institutions shall calculate the replacement cost of the netting set in accordance withArticle 275(2)for margined transactions. The potential future exposure of the netting set shall be calculated in accordance withArticle 278with the modification that AggAddOn shall be set equal to the sum of AggAddOn across each sub-netting set, with sub-netting sets constructed as follows:",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "274_9",
+                    "text": "Institutions may set to zero the exposure value of a netting set that satisfies all the following conditions:",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "274_10",
+                    "text": "In a netting set, institutions shall replace a transaction which is a finite linear combination of bought or sold call or put options with all the single options that form that linear combination, taken as an individual transaction, for the purpose of calculating the exposure value of the netting set in accordance with this Section. Each such combination of options shall be treated as an individual transaction in the netting set in which the combination is included for the purpose of calculating the exposure value.",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "In a netting set, institutions shall replace a transaction which is a finite linear combination of bought or sold call or put options with all the single options that form that linear combination, taken as an individual transaction, for the purpose of calculating the exposure value of the netting set in accordance with this Section. Each such combination of options shall be treated as an individual transaction in the netting set in which the combination is included for the purpose of calculating the exposure value.",
+                            "obligation_type": "GENERAL"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "274_11",
+                    "text": "The exposure value of a credit derivative transaction representing a long position in the underlying may be capped to the amount of outstanding unpaid premium provided it is treated as its own netting set that is not subject to a margin agreement.",
+                    "contains_conditional": true,
+                    "obligations": []
+                }
+            ],
+            "change_status": "unchanged"
+        },
+        {
+            "source_id": "PRA_CRR3_SACCR",
+            "regulation": "CRR3",
+            "article_number": "275",
+            "article_title": "Article 275 Replacement Cost",
+            "source_url": "https://www.prarulebook.co.uk/pra-rules/counterparty-credit-risk-crr/13-02-2026",
+            "effective_date": "13-02-2026",
+            "version_hash": "abdd840dad9dddd829abe991ea5d7ac1bdb2963a97cf938fee2cfd1a7b3e4f93",
+            "clauses": [
+                {
+                    "clause_id": "275_1",
+                    "text": "Institutions shall calculate the replacement cost RC for netting sets that are not subject to a margin agreement, or are subject to aone way margin agreementwhere the institution is required to post, but not entitled to receive, variation margin, in accordance with the following formula:",
+                    "contains_conditional": true,
+                    "obligations": [
+                        {
+                            "obligation_text": "Institutions shall calculate the replacement cost RC for netting sets that are not subject to a margin agreement, or are subject to aone way margin agreementwhere the institution is required to post, but not entitled to receive, variation margin, in accordance with the following formula:",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "275_2",
+                    "text": "For netting sets that are subject toone way margin agreementswhere the institution is required to post, but not entitled to receive, variation margin, NICA shall include VM (as defined inparagraph 2).",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "For netting sets that are subject toone way margin agreementswhere the institution is required to post, but not entitled to receive, variation margin, NICA shall include VM (as defined inparagraph 2).",
+                            "obligation_type": "GENERAL"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "275_3",
+                    "text": "Institutions shall calculate the replacement cost for single netting sets that are subject to margin agreements (other than those subject to the treatment underArticle 275(1)) in accordance with the following formula:",
+                    "contains_conditional": true,
+                    "obligations": [
+                        {
+                            "obligation_text": "Institutions shall calculate the replacement cost for single netting sets that are subject to margin agreements (other than those subject to the treatment underArticle 275(1)) in accordance with the following formula:",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "275_4",
+                    "text": "RC = max{CMV\u2013 VM \u2013NICA, TH + MTA \u2013NICA, 0}",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "275_5",
+                    "text": "RC = the replacement cost;",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "275_6",
+                    "text": "VM = the volatility-adjusted value of the net variation margin received or posted, as applicable, to the netting set on a regular basis to mitigate changes in the netting set'sCMV;",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "275_7",
+                    "text": "TH = themargin thresholdapplicable to the netting set under the margin agreements below which the institution cannot call for collateral; and",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "275_8",
+                    "text": "MTA = the minimum transfer amount applicable to the netting set under the margin agreements.",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "275_9",
+                    "text": "Institutions shall calculate the replacement cost for multiple netting sets that are subject to the same margin agreement in accordance with the following formula:",
+                    "contains_conditional": true,
+                    "obligations": [
+                        {
+                            "obligation_text": "Institutions shall calculate the replacement cost for multiple netting sets that are subject to the same margin agreement in accordance with the following formula:",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "275_10",
+                    "text": "For the purposes of the first subparagraph,NICAMAmay be calculated at trade level, at netting set level or at the level of all the netting sets to which the margin agreement applies depending on the level at which the margin agreement applies.",
+                    "contains_conditional": false,
+                    "obligations": []
+                }
+            ],
+            "change_status": "unchanged"
+        },
+        {
+            "source_id": "PRA_CRR3_SACCR",
+            "regulation": "CRR3",
+            "article_number": "276",
+            "article_title": "Article 276 Recognition and Treatment of Collateral",
+            "source_url": "https://www.prarulebook.co.uk/pra-rules/counterparty-credit-risk-crr/13-02-2026",
+            "effective_date": "13-02-2026",
+            "version_hash": "e722b4e83e69f1ec04816f8f3ba71870005ec513f61a1ffc64ba934af2eb8a48",
+            "clauses": [
+                {
+                    "clause_id": "276_1",
+                    "text": "For the purposes of this Section, institutions shall calculate the collateral amounts of VM, VMMA,NICAandNICAMA,by applying all the following requirements:",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "For the purposes of this Section, institutions shall calculate the collateral amounts of VM, VMMA,NICAandNICAMA,by applying all the following requirements:",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "276_2",
+                    "text": "For the calculation of the volatility-adjusted value of collateral posted referred to in point (d) ofparagraph 1of this Article, institutions shall replace the formula set out in Article 223(2) with the following formula:",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "For the calculation of the volatility-adjusted value of collateral posted referred to in point (d) ofparagraph 1of this Article, institutions shall replace the formula set out in Article 223(2) with the following formula:",
+                            "obligation_type": "GENERAL"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "276_3",
+                    "text": "CVA= the volatility-adjusted value of collateral posted; and",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "276_4",
+                    "text": "HCand Hfxare defined in accordance with Article 223(2).",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "276_5",
+                    "text": "For the purposes of point (d) ofparagraph 1, institutions shall set the liquidation period relevant for the calculation of the volatility-adjusted value of any collateral received or posted in accordance with one of the following time horizons:",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "For the purposes of point (d) ofparagraph 1, institutions shall set the liquidation period relevant for the calculation of the volatility-adjusted value of any collateral received or posted in accordance with one of the following time horizons:",
+                            "obligation_type": "GENERAL"
+                        }
+                    ]
+                }
+            ],
+            "change_status": "unchanged"
+        },
+        {
+            "source_id": "PRA_CRR3_SACCR",
+            "regulation": "CRR3",
+            "article_number": "277",
+            "article_title": "Article 277 Mapping of Transactions to Risk Categories",
+            "source_url": "https://www.prarulebook.co.uk/pra-rules/counterparty-credit-risk-crr/13-02-2026",
+            "effective_date": "13-02-2026",
+            "version_hash": "a2ea341c42f54d8b8bf69f099614d6ac41057c7c7bd333fa2d9c554ed17341fe",
+            "clauses": [
+                {
+                    "clause_id": "277_1",
+                    "text": "Institutions shall map each transaction of a netting set to one of the following risk categories to determine the potential future exposure of the netting set referred to inArticle 278:",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "Institutions shall map each transaction of a netting set to one of the following risk categories to determine the potential future exposure of the netting set referred to inArticle 278:",
+                            "obligation_type": "GENERAL"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "277_2",
+                    "text": "Institutions shall conduct the mapping referred to inparagraph 1on the basis of the primary risk driver of a derivative transaction. The primary risk driver shall be the only material risk driver of a derivative transaction.",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "Institutions shall conduct the mapping referred to inparagraph 1on the basis of the primary risk driver of a derivative transaction. The primary risk driver shall be the only material risk driver of a derivative transaction.",
+                            "obligation_type": "GENERAL"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "277_3",
+                    "text": "By way of derogation fromparagraph 2, institutions shall map derivative transactions that have more than one material risk driver to more than one risk category. Where all the material risk drivers of one of those transactions belong to the same risk category, institutions shall only be required to map that transaction once to that risk category on the basis of the most material of those risk drivers. Where the material risk drivers of one of those transactions belong to different risk categories, institutions shall map that transaction once to each risk category for which the transaction has at least one material risk driver, on the basis of the most material of the risk drivers in that risk category.",
+                    "contains_conditional": true,
+                    "obligations": [
+                        {
+                            "obligation_text": "By way of derogation fromparagraph 2, institutions shall map derivative transactions that have more than one material risk driver to more than one risk category. Where all the material risk drivers of one of those transactions belong to the same risk category, institutions shall only be required to map that transaction once to that risk category on the basis of the most material of those risk drivers. Where the material risk drivers of one of those transactions belong to different risk categories, institutions shall map that transaction once to each risk category for which the transaction has at least one material risk driver, on the basis of the most material of the risk drivers in that risk category.",
+                            "obligation_type": "GENERAL"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "277_4",
+                    "text": "Notwithstandingparagraphs 1,2and3, when mapping transactions to the risk categories listed inparagraph 1, institutions shall apply the following requirements:",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "Notwithstandingparagraphs 1,2and3, when mapping transactions to the risk categories listed inparagraph 1, institutions shall apply the following requirements:",
+                            "obligation_type": "GENERAL"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "277_5",
+                    "text": "[Note: Provision left blank]",
+                    "contains_conditional": false,
+                    "obligations": []
+                }
+            ],
+            "change_status": "unchanged"
+        },
+        {
+            "source_id": "PRA_CRR3_SACCR",
+            "regulation": "CRR3",
+            "article_number": "277a",
+            "article_title": "Article 277a Hedging Sets",
+            "source_url": "https://www.prarulebook.co.uk/pra-rules/counterparty-credit-risk-crr/13-02-2026",
+            "effective_date": "13-02-2026",
+            "version_hash": "8066aee0a27f74782a569901588cce107f053968f5a8ef603a3466690dc3cabe",
+            "clauses": [
+                {
+                    "clause_id": "277a_1",
+                    "text": "Institutions shall establish the relevanthedging setsfor each risk category of a netting set and assign each transaction to thosehedging setsas follows:",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "Institutions shall establish the relevanthedging setsfor each risk category of a netting set and assign each transaction to thosehedging setsas follows:",
+                            "obligation_type": "GENERAL"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "277a_2",
+                    "text": "For the purposes of point (a) of the first subparagraph of this paragraph, transactions mapped to the interest rate risk category that have an inflation variable as the primary risk driver shall be assigned to separatehedging sets, other than thehedging setsestablished for transactions mapped to the interest rate risk category that do not have an inflation variable as the primary risk driver. Those transactions shall be assigned to the samehedging setonly where their primary risk driver, or the most material risk driver in the given risk category for transactions referred to inArticle 277(3), is denominated in the same currency.",
+                    "contains_conditional": true,
+                    "obligations": [
+                        {
+                            "obligation_text": "For the purposes of point (a) of the first subparagraph of this paragraph, transactions mapped to the interest rate risk category that have an inflation variable as the primary risk driver shall be assigned to separatehedging sets, other than thehedging setsestablished for transactions mapped to the interest rate risk category that do not have an inflation variable as the primary risk driver. Those transactions shall be assigned to the samehedging setonly where their primary risk driver, or the most material risk driver in the given risk category for transactions referred to inArticle 277(3), is denominated in the same currency.",
+                            "obligation_type": "GENERAL"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "277a_3",
+                    "text": "By way of derogation fromparagraph 1of this Article, institutions shall establish separate individualhedging setsin each risk category for the following transactions:",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "By way of derogation fromparagraph 1of this Article, institutions shall establish separate individualhedging setsin each risk category for the following transactions:",
+                            "obligation_type": "GENERAL"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "277a_4",
+                    "text": "For the purposes of point (a) of the first subparagraph of this paragraph, institutions shall assign transactions to the samehedging setof the relevant risk category only where their primary risk driver, or the most material risk driver in the given risk category for transactions referred to inArticle 277(3), is identical.",
+                    "contains_conditional": true,
+                    "obligations": [
+                        {
+                            "obligation_text": "For the purposes of point (a) of the first subparagraph of this paragraph, institutions shall assign transactions to the samehedging setof the relevant risk category only where their primary risk driver, or the most material risk driver in the given risk category for transactions referred to inArticle 277(3), is identical.",
+                            "obligation_type": "GENERAL"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "277a_5",
+                    "text": "For the purposes of point (b) of the first subparagraph, institutions shall assign transactions to the samehedging setof the relevant risk category only where the pair of risk drivers in those transactions as referred to therein is identical and the two risk drivers contained in this pair are positively correlated. Otherwise, institutions shall assign transactions referred to in point (b) of the first subparagraph to one of thehedging setsestablished in accordance withparagraph 1, on the basis of only one of the two risk drivers referred to in point (b) of the first subparagraph.",
+                    "contains_conditional": true,
+                    "obligations": [
+                        {
+                            "obligation_text": "For the purposes of point (b) of the first subparagraph, institutions shall assign transactions to the samehedging setof the relevant risk category only where the pair of risk drivers in those transactions as referred to therein is identical and the two risk drivers contained in this pair are positively correlated. Otherwise, institutions shall assign transactions referred to in point (b) of the first subparagraph to one of thehedging setsestablished in accordance withparagraph 1, on the basis of only one of the two risk drivers referred to in point (b) of the first subparagraph.",
+                            "obligation_type": "GENERAL"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "277a_6",
+                    "text": "Institutions shall make available upon request by the competent authorities the number ofhedging setsestablished in accordance withparagraph 2of this Article for each risk category, with the primary risk driver, or the most material risk driver in the given risk category for transactions referred to inArticle 277(3), or the pair of risk drivers of each of thosehedging setsand with the number of transactions in each of thosehedging sets.",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "Institutions shall make available upon request by the competent authorities the number ofhedging setsestablished in accordance withparagraph 2of this Article for each risk category, with the primary risk driver, or the most material risk driver in the given risk category for transactions referred to inArticle 277(3), or the pair of risk drivers of each of thosehedging setsand with the number of transactions in each of thosehedging sets.",
+                            "obligation_type": "GENERAL"
+                        }
+                    ]
+                }
+            ],
+            "change_status": "unchanged"
+        },
+        {
+            "source_id": "PRA_CRR3_SACCR",
+            "regulation": "CRR3",
+            "article_number": "278",
+            "article_title": "Article 278 Potential Future Exposure",
+            "source_url": "https://www.prarulebook.co.uk/pra-rules/counterparty-credit-risk-crr/13-02-2026",
+            "effective_date": "13-02-2026",
+            "version_hash": "403daf16d46c3047b97ef2a116ebadee1d2f25f0bdb814aa44dfe0140c7a5007",
+            "clauses": [
+                {
+                    "clause_id": "278_1",
+                    "text": "Institutions shall calculate the potential future exposure of a netting set as follows:",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "Institutions shall calculate the potential future exposure of a netting set as follows:",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "278_2",
+                    "text": "PFE = multiplier \u00b7 AggAddOn",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "278_3",
+                    "text": "PFE = the potential future exposure;",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "278_4",
+                    "text": "multiplier = the multiplication factor calculated in accordance with the formula referred to inparagraph 3;",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "278_5",
+                    "text": "a = the index that denotes the risk categories included in the calculation of the potential future exposure of the netting set;",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "278_6",
+                    "text": "AddOn(a)= the add-on for risk category a calculated in accordance withArticles 280ato280f, as applicable.",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "278_7",
+                    "text": "For the purpose of this calculation, institutions shall include the add-on of a given risk category in the calculation of the potential future exposure of a netting set where at least one transaction of the netting set has been mapped to that risk category.",
+                    "contains_conditional": true,
+                    "obligations": [
+                        {
+                            "obligation_text": "For the purpose of this calculation, institutions shall include the add-on of a given risk category in the calculation of the potential future exposure of a netting set where at least one transaction of the netting set has been mapped to that risk category.",
+                            "obligation_type": "GENERAL"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "278_8",
+                    "text": "The potential future exposure of multiple netting sets that are subject to one margin agreement, as referred inArticle 275(3), shall be calculated as the sum of the potential future exposures of all the individual netting sets as if they were not subject to any form of a margin agreement.",
+                    "contains_conditional": true,
+                    "obligations": [
+                        {
+                            "obligation_text": "The potential future exposure of multiple netting sets that are subject to one margin agreement, as referred inArticle 275(3), shall be calculated as the sum of the potential future exposures of all the individual netting sets as if they were not subject to any form of a margin agreement.",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "278_9",
+                    "text": "For the purposes ofparagraph 1, the multiplier shall be calculated as follows:",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "For the purposes ofparagraph 1, the multiplier shall be calculated as follows:",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "278_10",
+                    "text": "y = 2.(1 \u2013 Floorm).AggAddOn",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "278_11",
+                    "text": "NICAi= thenet independent collateral amountcalculated only for transactions that are included in netting set i.NICAishall be calculated at trade level or at netting set level depending on the margin agreement.",
+                    "contains_conditional": false,
+                    "obligations": []
+                }
+            ],
+            "change_status": "unchanged"
+        },
+        {
+            "source_id": "PRA_CRR3_SACCR",
+            "regulation": "CRR3",
+            "article_number": "279",
+            "article_title": "Article 279 Calculation of the Risk Position",
+            "source_url": "https://www.prarulebook.co.uk/pra-rules/counterparty-credit-risk-crr/13-02-2026",
+            "effective_date": "13-02-2026",
+            "version_hash": "af9ca1715a1d3b0d4aca428284b4248217be8782348ad150322b56366689c661",
+            "clauses": [
+                {
+                    "clause_id": "279_1",
+                    "text": "For the purpose of calculating the risk category add-ons referred to inArticles 280ato280f, institutions shall calculate the risk position of each transaction of a netting set as follows:",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "For the purpose of calculating the risk category add-ons referred to inArticles 280ato280f, institutions shall calculate the risk position of each transaction of a netting set as follows:",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "279_2",
+                    "text": "RiskPosition =  \u03b4  \u00b7 AdjNot \u00b7 MF",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "279_3",
+                    "text": "\u03b4 = the supervisory delta of the transaction calculated in accordance with the formula laid down inArticle 279a;",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "279_4",
+                    "text": "AdjNot = the adjusted notional amount of the transaction calculated in accordance withArticle 279b; and",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "279_5",
+                    "text": "MF = the maturity factor of the transaction calculated in accordance with the formula laid down inArticle 279c.",
+                    "contains_conditional": false,
+                    "obligations": []
+                }
+            ],
+            "change_status": "unchanged"
+        },
+        {
+            "source_id": "PRA_CRR3_SACCR",
+            "regulation": "CRR3",
+            "article_number": "279a",
+            "article_title": "Article 279a Supervisory Delta",
+            "source_url": "https://www.prarulebook.co.uk/pra-rules/counterparty-credit-risk-crr/13-02-2026",
+            "effective_date": "13-02-2026",
+            "version_hash": "944222e09674757e982d8a70c580b8cb9b610aade8d081b3ba134db7862aa586",
+            "clauses": [
+                {
+                    "clause_id": "279a_1",
+                    "text": "Institutions shall calculate the supervisory delta as follows:",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "Institutions shall calculate the supervisory delta as follows:",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "279a_2",
+                    "text": "For the purposes of this Section, a long position in the primary risk driver or in the most material risk driver in the given risk category for transactions referred to inArticle 277(3)means that the market value of the transaction increases when the value of that risk driver increases and a short position in the primary risk driver or in the most material risk driver in the given risk category for transactions referred to inArticle 277(3)means that the market value of the transaction decreases when the value of that risk driver increases.",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "279a_3",
+                    "text": "[Note: Provision left blank]",
+                    "contains_conditional": false,
+                    "obligations": []
+                }
+            ],
+            "change_status": "unchanged"
+        },
+        {
+            "source_id": "PRA_CRR3_SACCR",
+            "regulation": "CRR3",
+            "article_number": "279b",
+            "article_title": "Article 279b Adjusted Notional Amount",
+            "source_url": "https://www.prarulebook.co.uk/pra-rules/counterparty-credit-risk-crr/13-02-2026",
+            "effective_date": "13-02-2026",
+            "version_hash": "5a68d2c61a1ba727fdaece23e08f4efcea2061d53b0eecc4e742de66b1d780fa",
+            "clauses": [
+                {
+                    "clause_id": "279b_1",
+                    "text": "Institutions shall calculate the adjusted notional amount as follows:",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "Institutions shall calculate the adjusted notional amount as follows:",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "279b_2",
+                    "text": "Institutions shall determine the notional amount or number of units of the underlying instrument for the purpose of calculating the adjusted notional amount of a transaction referred to inparagraph 1as follows:",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "Institutions shall determine the notional amount or number of units of the underlying instrument for the purpose of calculating the adjusted notional amount of a transaction referred to inparagraph 1as follows:",
+                            "obligation_type": "GENERAL"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "279b_3",
+                    "text": "Institutions shall convert the adjusted notional amount of a transaction into their reporting currency at the prevailing spot exchange rate where the adjusted notional amount is calculated under this Article from a contractual notional amount or a market price of the number of units of the underlying instrument denominated in another currency.",
+                    "contains_conditional": true,
+                    "obligations": [
+                        {
+                            "obligation_text": "Institutions shall convert the adjusted notional amount of a transaction into their reporting currency at the prevailing spot exchange rate where the adjusted notional amount is calculated under this Article from a contractual notional amount or a market price of the number of units of the underlying instrument denominated in another currency.",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                }
+            ],
+            "change_status": "unchanged"
+        },
+        {
+            "source_id": "PRA_CRR3_SACCR",
+            "regulation": "CRR3",
+            "article_number": "279c",
+            "article_title": "Article 279c Maturity Factor",
+            "source_url": "https://www.prarulebook.co.uk/pra-rules/counterparty-credit-risk-crr/13-02-2026",
+            "effective_date": "13-02-2026",
+            "version_hash": "bda9e8833dc9f4b8ed04ecf280e821707b7e7c63093c09c2dda9a69272478f64",
+            "clauses": [
+                {
+                    "clause_id": "279c_1",
+                    "text": "Institutions shall calculate the maturity factor as follows:",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "Institutions shall calculate the maturity factor as follows:",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "279c_2",
+                    "text": "For the purposes ofparagraph 1, the remaining maturity shall be equal to the period of time until the next reset date for transactions that are structured to settle outstanding exposure following specified payment dates and where the terms are reset in such a way that the market value of the contract shall be zero on those specified payment dates.",
+                    "contains_conditional": true,
+                    "obligations": [
+                        {
+                            "obligation_text": "For the purposes ofparagraph 1, the remaining maturity shall be equal to the period of time until the next reset date for transactions that are structured to settle outstanding exposure following specified payment dates and where the terms are reset in such a way that the market value of the contract shall be zero on those specified payment dates.",
+                            "obligation_type": "GENERAL"
+                        }
+                    ]
+                }
+            ],
+            "change_status": "unchanged"
+        },
+        {
+            "source_id": "PRA_CRR3_SACCR",
+            "regulation": "CRR3",
+            "article_number": "280",
+            "article_title": "Article 280 Hedging Set Supervisory Factor Coefficient",
+            "source_url": "https://www.prarulebook.co.uk/pra-rules/counterparty-credit-risk-crr/13-02-2026",
+            "effective_date": "13-02-2026",
+            "version_hash": "dc237dbd29397a5e38a108a57c255543b3132c68f491a046b39dcf6d98ad3f88",
+            "clauses": [
+                {
+                    "clause_id": "280_1",
+                    "text": "For the purpose of calculating the add-on of ahedging setas referred to inArticles 280ato280f, thehedging setsupervisory factor coefficient \u2018\u03b5\u2019 shall be the following:",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "For the purpose of calculating the add-on of ahedging setas referred to inArticles 280ato280f, thehedging setsupervisory factor coefficient \u2018\u03b5\u2019 shall be the following:",
+                            "obligation_type": "GENERAL"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "280_2",
+                    "text": "\u03b5=  1 for thehedging setsestablished in accordance withArticle 277a(1)",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280_3",
+                    "text": "5 for thehedging setsestablished in accordance with point (a) ofArticle 277a(2)",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280_4",
+                    "text": "0.5 for thehedging setsestablished in accordance with point (b) ofArticle 277a(2)",
+                    "contains_conditional": false,
+                    "obligations": []
+                }
+            ],
+            "change_status": "unchanged"
+        },
+        {
+            "source_id": "PRA_CRR3_SACCR",
+            "regulation": "CRR3",
+            "article_number": "280a",
+            "article_title": "Article 280a Interest Rate Risk Category Add-On",
+            "source_url": "https://www.prarulebook.co.uk/pra-rules/counterparty-credit-risk-crr/13-02-2026",
+            "effective_date": "13-02-2026",
+            "version_hash": "685d6d258a4775eccc7747705191cd6989a7c3b960a7c1be7c3142d04b5af2ee",
+            "clauses": [
+                {
+                    "clause_id": "280a_1",
+                    "text": "For the purposes ofArticle 278, institutions shall calculate the interest rate risk category add-on for a given netting set as follows:",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "For the purposes ofArticle 278, institutions shall calculate the interest rate risk category add-on for a given netting set as follows:",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "280a_2",
+                    "text": "AddOnIR= the interest rate risk category add-on;",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280a_3",
+                    "text": "j = the index that denotes all the interest risk ratehedging setsestablished in accordance with point (a) ofArticle 277a(1)and withArticle 277a(2)for the netting set; and",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280a_4",
+                    "text": "= the interest rate risk category add-on forhedging setj calculated in accordance withparagraph 2.",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280a_5",
+                    "text": "Institutions shall calculate the interest rate risk category add-on forhedging setj as follows:",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "Institutions shall calculate the interest rate risk category add-on forhedging setj as follows:",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "280a_6",
+                    "text": "\u03b5j= thehedging setsupervisory factor coefficient ofhedging setj determined in accordance with the applicable value specified inArticle 280;",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280a_7",
+                    "text": "SFIR= the supervisory factor for the interest rate risk category with a value equal to 0.5%; and",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280a_8",
+                    "text": "EffNotIR= the effective notional amount ofhedging setj calculated in accordance withparagraph 3.",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280a_9",
+                    "text": "For the purpose of calculating the effective notional amount ofhedging setj, institutions shall first map each transaction of thehedging setto the appropriate bucket in Table 2. They shall do so on the basis of the end date of each transaction as determined under point (a) ofArticle 279b(1):",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "For the purpose of calculating the effective notional amount ofhedging setj, institutions shall first map each transaction of thehedging setto the appropriate bucket in Table 2. They shall do so on the basis of the end date of each transaction as determined under point (a) ofArticle 279b(1):",
+                            "obligation_type": "GENERAL"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "280a_10",
+                    "text": "Institutions shall then calculate the effective notional amount ofhedging setj in accordance with the following formula:",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "Institutions shall then calculate the effective notional amount ofhedging setj in accordance with the following formula:",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "280a_11",
+                    "text": "= the effective notional amount ofhedging setj; and",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280a_12",
+                    "text": "Dj,k= the effective notional amount of bucket k ofhedging setj calculated as follows:",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280a_13",
+                    "text": "l = the index that denotes the risk position.",
+                    "contains_conditional": false,
+                    "obligations": []
+                }
+            ],
+            "change_status": "unchanged"
+        },
+        {
+            "source_id": "PRA_CRR3_SACCR",
+            "regulation": "CRR3",
+            "article_number": "280b",
+            "article_title": "Article 280b Foreign Exchange Risk Category Add-On",
+            "source_url": "https://www.prarulebook.co.uk/pra-rules/counterparty-credit-risk-crr/13-02-2026",
+            "effective_date": "13-02-2026",
+            "version_hash": "6288b31e53d88d364d66b2f8b66ae2c7f943b5a008a79af140d23cac5f264cb7",
+            "clauses": [
+                {
+                    "clause_id": "280b_1",
+                    "text": "For the purposes ofArticle 278, institutions shall calculate the foreign exchange risk category add-on for a given netting set as follows:",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "For the purposes ofArticle 278, institutions shall calculate the foreign exchange risk category add-on for a given netting set as follows:",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "280b_2",
+                    "text": "AddOnFX= the foreign exchange risk category add on;",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280b_3",
+                    "text": "J = the index that denotes the foreign exchange riskhedging setsestablished in accordance with point (b) ofArticle 277a(1)and withArticle 277a(2)for the netting set; and",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280b_4",
+                    "text": "= the foreign exchange risk category add-on forhedging setj calculated in accordance withparagraph 2.",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280b_5",
+                    "text": "Institutions shall calculate the foreign exchange risk category add-on forhedging setj as follows:",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "Institutions shall calculate the foreign exchange risk category add-on forhedging setj as follows:",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "280b_6",
+                    "text": "\u03b5jthe hedging set supervisory factor coefficient ofhedging setj determined in accordance withArticle 280;",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280b_7",
+                    "text": "SFFXthe supervisory factor for the foreign exchange risk category with a value equal to 4%;",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280b_8",
+                    "text": "the effective notional amount ofhedging setj calculated as follows:",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280b_9",
+                    "text": "l = the index that denotes the risk position",
+                    "contains_conditional": false,
+                    "obligations": []
+                }
+            ],
+            "change_status": "unchanged"
+        },
+        {
+            "source_id": "PRA_CRR3_SACCR",
+            "regulation": "CRR3",
+            "article_number": "280c",
+            "article_title": "Article 280c Credit Risk Category Add-On",
+            "source_url": "https://www.prarulebook.co.uk/pra-rules/counterparty-credit-risk-crr/13-02-2026",
+            "effective_date": "13-02-2026",
+            "version_hash": "eb101dabc6a51248e8c9624606877fb2f5cf36e873b58fc16c1cb988458f5b81",
+            "clauses": [
+                {
+                    "clause_id": "280c_1",
+                    "text": "For the purposes ofparagraph 2, institutions shall establish the relevant credit reference entities of the netting set in accordance with the following:",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "For the purposes ofparagraph 2, institutions shall establish the relevant credit reference entities of the netting set in accordance with the following:",
+                            "obligation_type": "GENERAL"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "280c_2",
+                    "text": "For the purposes ofArticle 278, institutions shall calculate the credit risk category add-on for a given netting set as follows:",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "For the purposes ofArticle 278, institutions shall calculate the credit risk category add-on for a given netting set as follows:",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "280c_3",
+                    "text": "= credit risk category add-on;",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280c_4",
+                    "text": "j = the index that denotes all the credit riskhedging setsestablished in accordance with point (c) ofArticle 277a(1)and withArticle 277a(2)for the netting set; and",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280c_5",
+                    "text": "= the credit risk category add-on forhedging setj calculated in accordance withparagraph 3.",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280c_6",
+                    "text": "Institutions shall calculate the credit risk category add-on forhedging setj as follows:",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "Institutions shall calculate the credit risk category add-on forhedging setj as follows:",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "280c_7",
+                    "text": "= the credit risk category add-on forhedging setj;",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280c_8",
+                    "text": "\u03b5j= thehedging setsupervisory factor coefficient ofhedging setj determined in accordance withArticle 280;",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280c_9",
+                    "text": "k = the index that denotes the credit reference entities of the netting set established in accordance withparagraph 1;",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280c_10",
+                    "text": "= the correlation factor of the credit reference entity k; where the credit reference entity k has been established in accordance with point (a) ofparagraph 1,= 50%, where the credit reference entity k has been established in accordance with point (b) ofparagraph 1,= 80%; and",
+                    "contains_conditional": true,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280c_11",
+                    "text": "AddOn(Entityk) = the add-on for the credit reference entity k determined in accordance withparagraph 4.",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280c_12",
+                    "text": "Institutions shall calculate the add-on for the credit reference entity k as follows:",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "Institutions shall calculate the add-on for the credit reference entity k as follows:",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "280c_13",
+                    "text": "the effective notional amount of the credit reference entity k calculated as follows:",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280c_14",
+                    "text": "l = the index that denotes the risk position; and",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280c_15",
+                    "text": "= the supervisory factor applicable to the credit reference entity k calculated in accordance withparagraph 5.",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280c_16",
+                    "text": "Institutions shall calculate the supervisory factor applicable to the credit reference entity k as follows:",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "Institutions shall calculate the supervisory factor applicable to the credit reference entity k as follows:",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                }
+            ],
+            "change_status": "unchanged"
+        },
+        {
+            "source_id": "PRA_CRR3_SACCR",
+            "regulation": "CRR3",
+            "article_number": "280d",
+            "article_title": "Article 280d Equity Risk Category Add-On",
+            "source_url": "https://www.prarulebook.co.uk/pra-rules/counterparty-credit-risk-crr/13-02-2026",
+            "effective_date": "13-02-2026",
+            "version_hash": "38c11baa290c0fccb3d0c91b2095de9c3e45d29ddfd1afee2a1ceca3407b208f",
+            "clauses": [
+                {
+                    "clause_id": "280d_1",
+                    "text": "For the purposes ofparagraph 2, institutions shall establish the relevant equity reference entities of the netting set in accordance with the following:",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "For the purposes ofparagraph 2, institutions shall establish the relevant equity reference entities of the netting set in accordance with the following:",
+                            "obligation_type": "GENERAL"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "280d_2",
+                    "text": "For the purposes ofArticle 278, institutions shall calculate the equity risk category add-on for a given netting set as follows:",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "For the purposes ofArticle 278, institutions shall calculate the equity risk category add-on for a given netting set as follows:",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "280d_3",
+                    "text": "AddOnEquity= the equity risk category add-on;",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280d_4",
+                    "text": "j = the index that denotes all the equity riskhedging setsestablished in accordance with point (d) ofArticle 277a(1) andArticle 277a(2)for the netting set; and",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280d_5",
+                    "text": "= the equity risk category add-on forhedging setj calculated in accordance withparagraph 3.",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280d_6",
+                    "text": "Institutions shall calculate the equity risk category add-on forhedging setj as follows:",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "Institutions shall calculate the equity risk category add-on forhedging setj as follows:",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "280d_7",
+                    "text": "= the equity risk category add-on forhedging setj;",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280d_8",
+                    "text": "\u03b5j= thehedging setsupervisory factor coefficient ofhedging setj determined in accordance withArticle 280;",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280d_9",
+                    "text": "k = the index that denotes the equity reference entities of the netting set established in accordance withparagraph 1;",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280d_10",
+                    "text": "= the correlation factor of the equity reference entity k; where the equity reference entity k has been established in accordance with point (a) ofparagraph 1,= 50%; where the equity reference has been established in accordance with point (b) ofparagraph 1,= 80%; and",
+                    "contains_conditional": true,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280d_11",
+                    "text": "AddOn(Entityk) = the add-on for the equity reference entity k determined in accordance withparagraph 4.",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280d_12",
+                    "text": "Institutions shall calculate the add-on for the equity reference entity k as follows:",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "Institutions shall calculate the add-on for the equity reference entity k as follows:",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "280d_13",
+                    "text": "AddOn(Entityk) = the add-on for the equity reference entity k;",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280d_14",
+                    "text": "= the supervisory factor applicable to the equity reference entity k; where the equity reference entity k has been established in accordance with point (a) ofparagraph 1,= 32%; where the equity reference entity k has been established in accordance with point (b) ofparagraph 1,= 20%; and",
+                    "contains_conditional": true,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280d_15",
+                    "text": "= the effective notional amount of the equity reference entity k calculated as follows:",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280d_16",
+                    "text": "l = the index that denotes the risk position.",
+                    "contains_conditional": false,
+                    "obligations": []
+                }
+            ],
+            "change_status": "unchanged"
+        },
+        {
+            "source_id": "PRA_CRR3_SACCR",
+            "regulation": "CRR3",
+            "article_number": "280e",
+            "article_title": "Article 280e Commodity Risk Category Add-On",
+            "source_url": "https://www.prarulebook.co.uk/pra-rules/counterparty-credit-risk-crr/13-02-2026",
+            "effective_date": "13-02-2026",
+            "version_hash": "21057aa1fa9237df472990724f9b5a936305ae79e57e0904800daffcd81209cc",
+            "clauses": [
+                {
+                    "clause_id": "280e_1",
+                    "text": "For the purposes ofArticle 278, institutions shall calculate the commodity risk category add-on for a given netting set as follows:",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "For the purposes ofArticle 278, institutions shall calculate the commodity risk category add-on for a given netting set as follows:",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "280e_2",
+                    "text": "AddOnCom= the commodity risk category add-on;",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280e_3",
+                    "text": "j = the index that denotes the commodityhedging setsestablished in accordance with point (e) ofArticle 277a(1)and withArticle 277a(2) for the netting set; and",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280e_4",
+                    "text": "= the commodity risk category add-on forhedging setj calculated in accordance withparagraph 4.",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280e_5",
+                    "text": "For the purpose of calculating the add-on for a commodityhedging setof a given netting set in accordance withparagraph 4, institutions shall establish the relevant commodity reference types of eachhedging set. Commodity derivative transactions shall be assigned to the same commodity reference type only where the underlying commodity instrument of those transactions has the same nature, irrespective of the delivery location and quality of the commodity instrument.",
+                    "contains_conditional": true,
+                    "obligations": [
+                        {
+                            "obligation_text": "For the purpose of calculating the add-on for a commodityhedging setof a given netting set in accordance withparagraph 4, institutions shall establish the relevant commodity reference types of eachhedging set. Commodity derivative transactions shall be assigned to the same commodity reference type only where the underlying commodity instrument of those transactions has the same nature, irrespective of the delivery location and quality of the commodity instrument.",
+                            "obligation_type": "GENERAL"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "280e_6",
+                    "text": "[Note: Provision left blank]",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280e_7",
+                    "text": "Institutions shall calculate the commodity risk category add-on forhedging setj as follows:",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "Institutions shall calculate the commodity risk category add-on forhedging setj as follows:",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "280e_8",
+                    "text": "= the commodity risk category add-on forhedging setj;",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280e_9",
+                    "text": "\u03b5j= thehedging setsupervisory factor coefficient ofhedging setj determined in accordance withArticle 280;",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280e_10",
+                    "text": "= the correlation factor of the commodity risk category with a value equal to 40%;",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280e_11",
+                    "text": "k = the index that denotes the commodity reference types of the netting set established in accordance withparagraph 2; ande",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280e_12",
+                    "text": "= the add-on for the commodity reference type k calculated in accordance withparagraph 5.",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280e_13",
+                    "text": "Institutions shall calculate the add-on for the commodity reference type k as follows:",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "Institutions shall calculate the add-on for the commodity reference type k as follows:",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "280e_14",
+                    "text": "= the add-on for the commodity reference type k;",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280e_15",
+                    "text": "= the supervisory factor applicable to the commodity reference type k; where the commodity reference type k corresponds to transactions allocated to thehedging setreferred to in point (e) ofArticle 277a(1), excluding transactions concerning electricity,= 18%; for transactions concerning electricity,= 40%; and",
+                    "contains_conditional": true,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280e_16",
+                    "text": "=the effective notional amount of the commodity reference type k calculated as follows:",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280e_17",
+                    "text": "l = the index that denotes the risk position.",
+                    "contains_conditional": false,
+                    "obligations": []
+                }
+            ],
+            "change_status": "unchanged"
+        },
+        {
+            "source_id": "PRA_CRR3_SACCR",
+            "regulation": "CRR3",
+            "article_number": "280f",
+            "article_title": "Article 280f Other Risks Category Add-On",
+            "source_url": "https://www.prarulebook.co.uk/pra-rules/counterparty-credit-risk-crr/13-02-2026",
+            "effective_date": "13-02-2026",
+            "version_hash": "768cc4d3d16ba2719a187e0cee8c7bf512565e166043df5246eaa7f23bc6a715",
+            "clauses": [
+                {
+                    "clause_id": "280f_1",
+                    "text": "For the purposes ofArticle 278, institutions shall calculate the other risks category add-on for a given netting set as follows:",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "For the purposes ofArticle 278, institutions shall calculate the other risks category add-on for a given netting set as follows:",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "280f_2",
+                    "text": "AddOnOther= the other risks category add-on;",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280f_3",
+                    "text": "j = the index that denotes the other riskhedging setsestablished in accordance with point (f) ofArticle 277a(1)andArticle 277a(2)for the netting set; and",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280f_4",
+                    "text": "= the other risks category add-on forhedging setj calculated in accordance withparagraph 2.",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280f_5",
+                    "text": "Institutions shall calculate the other risks category add-on forhedging setj as follows:",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "Institutions shall calculate the other risks category add-on forhedging setj as follows:",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "280f_6",
+                    "text": "= the other risks category add-on forhedging setj;",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280f_7",
+                    "text": "\u03b5j= the hedging set supervisory factor coefficient ofhedging setj determined in accordance withArticle 280;",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280f_8",
+                    "text": "SFOther= the supervisory factor for the other risk category with a value equal to 8%; and",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280f_9",
+                    "text": "= the effective notional amount ofhedging setj calculated as follows:",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "280f_10",
+                    "text": "l = the index that denotes the risk position.",
+                    "contains_conditional": false,
+                    "obligations": []
+                }
+            ],
+            "change_status": "unchanged"
+        },
+        {
+            "source_id": "PRA_CRR3_SACCR",
+            "regulation": "CRR3",
+            "article_number": "281",
+            "article_title": "Article 281 Calculation of the Exposure Value",
+            "source_url": "https://www.prarulebook.co.uk/pra-rules/counterparty-credit-risk-crr/13-02-2026",
+            "effective_date": "13-02-2026",
+            "version_hash": "5cb60f09f7c9ab414a14b936ac60849e0564b3d33ec8eba71b50fdd568aa8e60",
+            "clauses": [
+                {
+                    "clause_id": "281_1",
+                    "text": "Institutions shall calculate a single exposure value at netting set level in accordance withSection 3, subject toparagraph 2of this Article.",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "Institutions shall calculate a single exposure value at netting set level in accordance withSection 3, subject toparagraph 2of this Article.",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "281_2",
+                    "text": "The exposure value of a netting set shall be calculated in accordance with the following requirements:",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "The exposure value of a netting set shall be calculated in accordance with the following requirements:",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                }
+            ],
+            "change_status": "unchanged"
+        },
+        {
+            "source_id": "PRA_CRR3_SACCR",
+            "regulation": "CRR3",
+            "article_number": "282",
+            "article_title": "Article 282 Calculation of the Exposure Value",
+            "source_url": "https://www.prarulebook.co.uk/pra-rules/counterparty-credit-risk-crr/13-02-2026",
+            "effective_date": "13-02-2026",
+            "version_hash": "aeb2d7b5aa002a59d5695e4753d1fa3e74b421ca399c7ab7f8f504d99fc3b51d",
+            "clauses": [
+                {
+                    "clause_id": "282_1",
+                    "text": "Institutions may calculate a single exposure value for all the transactions within a contractual netting agreement where all the conditions set out inArticle 274(1)are met. Otherwise, institutions shall calculate an exposure value separately for each transaction, which shall be treated as its own netting set.",
+                    "contains_conditional": true,
+                    "obligations": [
+                        {
+                            "obligation_text": "Institutions may calculate a single exposure value for all the transactions within a contractual netting agreement where all the conditions set out inArticle 274(1)are met. Otherwise, institutions shall calculate an exposure value separately for each transaction, which shall be treated as its own netting set.",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "282_2",
+                    "text": "The exposure value of a netting set or a transaction shall be the product of 1.4 times the sum of the current replacement cost and the potential future exposure.",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "The exposure value of a netting set or a transaction shall be the product of 1.4 times the sum of the current replacement cost and the potential future exposure.",
+                            "obligation_type": "GENERAL"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "282_3",
+                    "text": "The current replacement cost referred to inparagraph 2shall be calculated as follows:",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "282_4",
+                    "text": "In order to calculate the current replacement cost, institutions shall updatecurrent market valuesat least monthly.",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "In order to calculate the current replacement cost, institutions shall updatecurrent market valuesat least monthly.",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "282_5",
+                    "text": "Institutions shall calculate the potential future exposure referred to inparagraph 2as follows:",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "Institutions shall calculate the potential future exposure referred to inparagraph 2as follows:",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "282_6",
+                    "text": "For calculating the potential exposure of interest-rate derivatives and credit derivatives in accordance with points b(i) and (b)(ii), an institution may choose to use the original maturity instead of the residual maturity of the contracts.",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "282_7",
+                    "text": "[Note: Articles 283 to 299 remain in theCRR]",
+                    "contains_conditional": false,
+                    "obligations": []
+                }
+            ],
+            "change_status": "unchanged"
+        },
+        {
+            "source_id": "PRA_CRR3_SACCR",
+            "regulation": "CRR3",
+            "article_number": "300",
+            "article_title": "Article 300 Definitions",
+            "source_url": "https://www.prarulebook.co.uk/pra-rules/counterparty-credit-risk-crr/13-02-2026",
+            "effective_date": "13-02-2026",
+            "version_hash": "c3eec3e7b93f48f27af399a146e0e863caea9228b891abca07a0ab0ef5a945cd",
+            "clauses": [
+                {
+                    "clause_id": "300_1",
+                    "text": "[Note: Article 300 is set out atrule 1.3of this Part]",
+                    "contains_conditional": false,
+                    "obligations": []
+                }
+            ],
+            "change_status": "unchanged"
+        },
+        {
+            "source_id": "PRA_CRR3_SACCR",
+            "regulation": "CRR3",
+            "article_number": "301",
+            "article_title": "Article 301 Material Scope",
+            "source_url": "https://www.prarulebook.co.uk/pra-rules/counterparty-credit-risk-crr/13-02-2026",
+            "effective_date": "13-02-2026",
+            "version_hash": "8a7b0c441dec136e96dcc8d32d0a4489a74481fab9087d121a856a2727b18271",
+            "clauses": [
+                {
+                    "clause_id": "301_1",
+                    "text": "This Section applies to the following contracts and transactions, for as long as they are outstanding with a CCP:",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "301_2",
+                    "text": "This Section does not apply to exposures arising from the settlement ofcash transactions. Institutions shall apply the treatment laid down in Title V to trade exposures arising from those transactions and a 0% risk weight to default fund contributions covering only those transactions. Institutions shall apply the treatment set out inArticle 307to default fund contributions that cover any of the contracts listed in the first subparagraph of this paragraph in addition tocash transactions.",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "This Section does not apply to exposures arising from the settlement ofcash transactions. Institutions shall apply the treatment laid down in Title V to trade exposures arising from those transactions and a 0% risk weight to default fund contributions covering only those transactions. Institutions shall apply the treatment set out inArticle 307to default fund contributions that cover any of the contracts listed in the first subparagraph of this paragraph in addition tocash transactions.",
+                            "obligation_type": "GENERAL"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "301_3",
+                    "text": "For the purposes of this Section, the following requirements shall apply:",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "For the purposes of this Section, the following requirements shall apply:",
+                            "obligation_type": "GENERAL"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "301_4",
+                    "text": "[Note: This rule corresponds to Article 301 of theCRRas it applied immediately before revocation by theTreasury.]",
+                    "contains_conditional": false,
+                    "obligations": []
+                }
+            ],
+            "change_status": "unchanged"
+        },
+        {
+            "source_id": "PRA_CRR3_SACCR",
+            "regulation": "CRR3",
+            "article_number": "302",
+            "article_title": "Article 302 Monitoring of Exposures to CCPs",
+            "source_url": "https://www.prarulebook.co.uk/pra-rules/counterparty-credit-risk-crr/13-02-2026",
+            "effective_date": "13-02-2026",
+            "version_hash": "9023759acd7a1ab763586b53299f2292a5b9ee811af11a4c5ac102cdecacc505",
+            "clauses": [
+                {
+                    "clause_id": "302_1",
+                    "text": "Institutions shall monitor all their exposures to CCPs and shall lay down procedures for the regular reporting of information on those exposures to senior management and appropriate committee or committees of the management body.",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "Institutions shall monitor all their exposures to CCPs and shall lay down procedures for the regular reporting of information on those exposures to senior management and appropriate committee or committees of the management body.",
+                            "obligation_type": "REPORTING"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "302_2",
+                    "text": "Institutions shall assess, through appropriate scenario analysis and stress testing, whether the level of own funds held against exposures to a CCP, including potential future or contingent credit exposures, exposures from default fund contributions and, where the institution is acting as aclearing member, exposures resulting from contractual arrangements as laid down inArticle 304, adequately relates to the inherent risks of those exposures.",
+                    "contains_conditional": true,
+                    "obligations": [
+                        {
+                            "obligation_text": "Institutions shall assess, through appropriate scenario analysis and stress testing, whether the level of own funds held against exposures to a CCP, including potential future or contingent credit exposures, exposures from default fund contributions and, where the institution is acting as aclearing member, exposures resulting from contractual arrangements as laid down inArticle 304, adequately relates to the inherent risks of those exposures.",
+                            "obligation_type": "GENERAL"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "302_3",
+                    "text": "[Note: This rule corresponds to Article 302 of theCRRas it applied immediately before revocation by theTreasury.]",
+                    "contains_conditional": false,
+                    "obligations": []
+                }
+            ],
+            "change_status": "unchanged"
+        },
+        {
+            "source_id": "PRA_CRR3_SACCR",
+            "regulation": "CRR3",
+            "article_number": "303",
+            "article_title": "Article 303 Treatment of Clearing Members' Exposures to CCPs",
+            "source_url": "https://www.prarulebook.co.uk/pra-rules/counterparty-credit-risk-crr/13-02-2026",
+            "effective_date": "13-02-2026",
+            "version_hash": "2d88d51c8aa00d5e9ea6eae86d144f83beba2f402eb7189306accbaba6187188",
+            "clauses": [
+                {
+                    "clause_id": "303_1",
+                    "text": "An institution that acts as aclearing member, either for its own purposes or as a financial intermediary between aclientand a CCP, shall calculate the own funds requirements for its exposures to a CCP as follows:",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "An institution that acts as aclearing member, either for its own purposes or as a financial intermediary between aclientand a CCP, shall calculate the own funds requirements for its exposures to a CCP as follows:",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "303_2",
+                    "text": "For the purposes ofparagraph 1, the sum of an institution's own funds requirements for its exposures to a QCCP due to trade exposures and default fund contributions shall be subject to a cap equal to the sum of own funds requirements that would be applied to those same exposures if the CCP were a non-qualifying CCP.",
+                    "contains_conditional": true,
+                    "obligations": [
+                        {
+                            "obligation_text": "For the purposes ofparagraph 1, the sum of an institution's own funds requirements for its exposures to a QCCP due to trade exposures and default fund contributions shall be subject to a cap equal to the sum of own funds requirements that would be applied to those same exposures if the CCP were a non-qualifying CCP.",
+                            "obligation_type": "GENERAL"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "303_3",
+                    "text": "[Note: This rule corresponds to Article 303 of theCRRas it applied immediately before revocation by theTreasury.]",
+                    "contains_conditional": false,
+                    "obligations": []
+                }
+            ],
+            "change_status": "unchanged"
+        },
+        {
+            "source_id": "PRA_CRR3_SACCR",
+            "regulation": "CRR3",
+            "article_number": "304",
+            "article_title": "Article 304 Treatment of Clearing Members' Exposures to Clients",
+            "source_url": "https://www.prarulebook.co.uk/pra-rules/counterparty-credit-risk-crr/13-02-2026",
+            "effective_date": "13-02-2026",
+            "version_hash": "8b36ccf45031d2da065d6f3f206109d8ba11bfddd75de42a30242dbb6158f45a",
+            "clauses": [
+                {
+                    "clause_id": "304_1",
+                    "text": "An institution that acts as aclearing memberand, in that capacity, acts as a financial intermediary between aclientand a CCP shall calculate the own funds requirements for itsCCP-related transactionswith thatclientin accordance withSections 1to 8 of this Chapter, with Section 4 of Chapter 4 of this Title and with Title VI, as applicable.",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "An institution that acts as aclearing memberand, in that capacity, acts as a financial intermediary between aclientand a CCP shall calculate the own funds requirements for itsCCP-related transactionswith thatclientin accordance withSections 1to 8 of this Chapter, with Section 4 of Chapter 4 of this Title and with Title VI, as applicable.",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "304_2",
+                    "text": "Where an institution acting as aclearing memberenters into a contractual arrangement with aclientt of anotherclearing memberthat facilitates, in accordance with Article 48(5) and (6), of Regulation (EU) No 648/2012, the transfer of positions and collateral referred to inArticle 305(2)(b) for thatclient, and that contractual agreement gives rise to a contingent obligation for that institution, that institution may attribute an exposure value of zero to that contingent obligation.",
+                    "contains_conditional": true,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "304_3",
+                    "text": "Where an institution that acts as aclearing memberuses the methods set out inSection 3or 6 of this Chapter to calculate the own funds requirement for its exposures, the following provisions shall apply:",
+                    "contains_conditional": true,
+                    "obligations": [
+                        {
+                            "obligation_text": "Where an institution that acts as aclearing memberuses the methods set out inSection 3or 6 of this Chapter to calculate the own funds requirement for its exposures, the following provisions shall apply:",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "304_4",
+                    "text": "By way of derogation from point (i) ofArticle 281(2), where an institution that acts as aclearing memberuses the method set out inSection 4to calculate the own funds requirement for its exposures to aclient, the institution may use a maturity factor of 0.21 for its calculation.",
+                    "contains_conditional": true,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "304_5",
+                    "text": "By way of derogation from point (d) ofArticle 282(4), where an institution that acts as aclearing memberuses the method set out inSection 5to calculate the own funds requirement for its exposures to aclient, that institution may use a maturity factor of 0.21 in that calculation.",
+                    "contains_conditional": true,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "304_6",
+                    "text": "An institution that acts as aclearing membermay use the reduced exposure at default resulting from the calculations set out inparagraphs 3,4and5for the purposes of calculating its own funds requirements for CVA risk in accordance with Title VI.",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "304_7",
+                    "text": "An institution that acts as aclearing memberthat collects collateral from aclientfor aCCP-related transactionand passes the collateral on to the CCP may recognise that collateral to reduce its exposure to theclientfor thatCCP-related transaction.",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "304_8",
+                    "text": "In the case of amulti-level client structure, the treatment set out in the first subparagraph may be applied at each level of that structure.",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "304_9",
+                    "text": "[Note: This rule corresponds to Article 304 of theCRRas it applied immediately before revocation by theTreasury.]",
+                    "contains_conditional": false,
+                    "obligations": []
+                }
+            ],
+            "change_status": "unchanged"
+        },
+        {
+            "source_id": "PRA_CRR3_SACCR",
+            "regulation": "CRR3",
+            "article_number": "305",
+            "article_title": "Article 305 Treatment of Clients' Exposures",
+            "source_url": "https://www.prarulebook.co.uk/pra-rules/counterparty-credit-risk-crr/13-02-2026",
+            "effective_date": "13-02-2026",
+            "version_hash": "188769e3049bb68344cc42d5bde08d099083d956dd0ed9da477bd2a02b97130d",
+            "clauses": [
+                {
+                    "clause_id": "305_1",
+                    "text": "An institution that is aclientshall calculate the own funds requirements for itsCCP-related transactionswith itsclearing memberin accordance withSections 1to 8 of this Chapter, with Section 4 of Chapter 4 of this Title and with Title VI as applicable.",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "305_2",
+                    "text": "Without prejudice to the approach specified inparagraph 1, where an institution is aclient, it may calculate the own funds requirements for its trade exposures forCCP-related transactionswith itsclearing memberin accordance withArticle 306provided that all the following conditions are met:",
+                    "contains_conditional": true,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "305_3",
+                    "text": "When assessing its compliance with the condition set out in point (b) of the first subparagraph, an institution may take into account any clear precedents of transfers ofclientpositions and of corresponding collateral at a CCP, and any industry intent to continue with that practice.",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "305_4",
+                    "text": "By way of derogation fromparagraph 2of this Article, where an institution that is aclientt fails to meet the condition set out in point (a) of that paragraph because that institution is not protected from losses in case theclearing memberand anotherclientof theclearing memberjointly default, provided that all the other conditions set out in points (a) to (d) of that paragraph are met, the institution may calculate the own funds requirements for its trade exposures for CCP-related transactions with itsclearing memberin accordance withArticle 306, subject to replacing the 2% risk weight set out in point (a) ofArticle 306(1)with a 4% risk weight.",
+                    "contains_conditional": true,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "305_5",
+                    "text": "In the case of amulti-level client structure, an institution that is alower-level clientaccessing the services of a CCP through ahigher-level client, may apply the treatment set out inparagraph 2or3only where the conditions in each paragraph are met at every level of that structure.",
+                    "contains_conditional": true,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "305_6",
+                    "text": "[Note: This rule corresponds to Article 305 of theCRRas it applied immediately before revocation by theTreasury.]",
+                    "contains_conditional": false,
+                    "obligations": []
+                }
+            ],
+            "change_status": "unchanged"
+        },
+        {
+            "source_id": "PRA_CRR3_SACCR",
+            "regulation": "CRR3",
+            "article_number": "306",
+            "article_title": "Article 306 Own Funds Requirements for Trade Exposures",
+            "source_url": "https://www.prarulebook.co.uk/pra-rules/counterparty-credit-risk-crr/13-02-2026",
+            "effective_date": "13-02-2026",
+            "version_hash": "1ea67de9c1e853e735a74b7e1dbdac1eefab9a27be4a62d60e3a849d8a4de128",
+            "clauses": [
+                {
+                    "clause_id": "306_1",
+                    "text": "An institution shall apply the following treatment to its trade exposures with CCPs:",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "An institution shall apply the following treatment to its trade exposures with CCPs:",
+                            "obligation_type": "GENERAL"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "306_2",
+                    "text": "By way of derogation fromparagraph 1, where assets posted as collateral to a CCP or aclearing memberarebankruptcy remotein the event that the CCP, theclearing memberor one or more of the other clients of theclearing memberbecomes insolvent, an institution may attribute an exposure value of zero to the counterparty credit risk exposures for those assets.",
+                    "contains_conditional": true,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "306_3",
+                    "text": "An institution shall calculate exposure values of its trade exposures with a CCP in accordance withSections 1to 8 of this Chapter and with Section 4 of Chapter 4, as applicable.",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "An institution shall calculate exposure values of its trade exposures with a CCP in accordance withSections 1to 8 of this Chapter and with Section 4 of Chapter 4, as applicable.",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "306_4",
+                    "text": "An institution shall calculate the risk-weighted exposure amounts for its trade exposures with CCPs for the purposes of Article 92(3) as the sum of the exposure values of its trade exposures with CCPs, calculated in accordance withparagraphs 2and3of this Article, multiplied by the risk weight determined in accordance withparagraph 1of this Article.",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "An institution shall calculate the risk-weighted exposure amounts for its trade exposures with CCPs for the purposes of Article 92(3) as the sum of the exposure values of its trade exposures with CCPs, calculated in accordance withparagraphs 2and3of this Article, multiplied by the risk weight determined in accordance withparagraph 1of this Article.",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "306_5",
+                    "text": "[Note: This rule corresponds to Article 306 of theCRRas it applied immediately before revocation by theTreasury.]",
+                    "contains_conditional": false,
+                    "obligations": []
+                }
+            ],
+            "change_status": "unchanged"
+        },
+        {
+            "source_id": "PRA_CRR3_SACCR",
+            "regulation": "CRR3",
+            "article_number": "307",
+            "article_title": "Article 307 Own Funds Requirements for Contributions to the Default Fund of a CCP",
+            "source_url": "https://www.prarulebook.co.uk/pra-rules/counterparty-credit-risk-crr/13-02-2026",
+            "effective_date": "13-02-2026",
+            "version_hash": "ecbfc05c5bb9fe15f9f355d3a73ff0cc1c7739a10d2d4829e5704747ef1e1a6b",
+            "clauses": [
+                {
+                    "clause_id": "307_1",
+                    "text": "An institution that acts as aclearing membershall apply the following treatment to its exposures arising from its contributions to the default fund of a CCP:",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "307_2",
+                    "text": "[Note: This rule corresponds to Article 307 of theCRRas it applied immediately before revocation by theTreasury.]",
+                    "contains_conditional": false,
+                    "obligations": []
+                }
+            ],
+            "change_status": "unchanged"
+        },
+        {
+            "source_id": "PRA_CRR3_SACCR",
+            "regulation": "CRR3",
+            "article_number": "308",
+            "article_title": "Article 308 Own Funds Requirements for Pre-Funded Contributions to the Default Fund of a QCCP",
+            "source_url": "https://www.prarulebook.co.uk/pra-rules/counterparty-credit-risk-crr/13-02-2026",
+            "effective_date": "13-02-2026",
+            "version_hash": "b1389ea1bbc739aa8a12e6d27123a44635e68af4ee362bf0ce93340e4d5e275d",
+            "clauses": [
+                {
+                    "clause_id": "308_1",
+                    "text": "The exposure value for an institution's pre-funded contribution to the default fund of a QCCP (DFi) shall be the amount paid in or the market value of the assets delivered by that institution reduced by any amount of that contribution that the QCCP has already used to absorb its losses following the default of one or more of itsclearing members.",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "The exposure value for an institution's pre-funded contribution to the default fund of a QCCP (DFi) shall be the amount paid in or the market value of the assets delivered by that institution reduced by any amount of that contribution that the QCCP has already used to absorb its losses following the default of one or more of itsclearing members.",
+                            "obligation_type": "GENERAL"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "308_2",
+                    "text": "An institution shall calculate the own funds requirement to cover the exposure arising from its pre-funded contribution as follows:",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "An institution shall calculate the own funds requirement to cover the exposure arising from its pre-funded contribution as follows:",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "308_3",
+                    "text": "Ki= the own funds requirement;",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "308_4",
+                    "text": "i = the index denoting theclearing member;",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "308_5",
+                    "text": "KCCP= the hypothetical capital of the QCCP communicated to the institution by the QCCP in accordance with Article 50c of Regulation (EU) No 648/2012;",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "308_6",
+                    "text": "DFi= the pre-funded contribution;",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "308_7",
+                    "text": "DFCCP= the pre-funded financial resources of the CCP communicated to the institution by the CCP in accordance with Article 50c of Regulation (EU) No 648/2012; and",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "308_8",
+                    "text": "DFCM= the sum of pre-funded contributions of allclearing membersof the QCCP communicated to the institution by the QCCP in accordance with Article 50c of Regulation (EU) No 648/2012.",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "308_9",
+                    "text": "An institution shall calculate the risk-weighted exposure amounts for exposures arising from that institution's pre-funded contribution to the default fund of a QCCP for the purposes of Article 92(3) as the own funds requirement, calculated in accordance withparagraph 2of this Article, multiplied by 12.5.",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "An institution shall calculate the risk-weighted exposure amounts for exposures arising from that institution's pre-funded contribution to the default fund of a QCCP for the purposes of Article 92(3) as the own funds requirement, calculated in accordance withparagraph 2of this Article, multiplied by 12.5.",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "308_10",
+                    "text": "[Note: This rule corresponds to Article 308 of theCRRas it applied immediately before revocation by theTreasury.]",
+                    "contains_conditional": false,
+                    "obligations": []
+                }
+            ],
+            "change_status": "unchanged"
+        },
+        {
+            "source_id": "PRA_CRR3_SACCR",
+            "regulation": "CRR3",
+            "article_number": "309",
+            "article_title": "Article 309 Own Funds Requirements for Pre-Funded Contributions to the Default Fund of a Non-Qualifying CCP and for Unfunded Contributions to a Non-Qualifying CCP",
+            "source_url": "https://www.prarulebook.co.uk/pra-rules/counterparty-credit-risk-crr/13-02-2026",
+            "effective_date": "13-02-2026",
+            "version_hash": "9bf252134554d0731026ffe72cb4104712108fc682d5c1582cefd173df114e21",
+            "clauses": [
+                {
+                    "clause_id": "309_1",
+                    "text": "An institution shall apply the following formula to calculate the own funds requirement for the exposures arising from its pre-funded contributions to the default fund of a non-qualifying CCP and from unfunded contributions to such CCP:",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "An institution shall apply the following formula to calculate the own funds requirement for the exposures arising from its pre-funded contributions to the default fund of a non-qualifying CCP and from unfunded contributions to such CCP:",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "309_2",
+                    "text": "K = the own funds requirement;",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "309_3",
+                    "text": "DF = the pre-funded contributions to the default fund of a non-qualifying CCP; and",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "309_4",
+                    "text": "UC = the unfunded contributions to the default fund of a non-qualifying CCP.",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "309_5",
+                    "text": "An institution shall calculate the risk-weighted exposure amounts for exposures arising from that institution's contribution to the default fund of a non-qualifying CCP for the purposes of Article 92(3) as the own funds requirement, calculated in accordance with paragraph1of this Article, multiplied by 12.5.",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "An institution shall calculate the risk-weighted exposure amounts for exposures arising from that institution's contribution to the default fund of a non-qualifying CCP for the purposes of Article 92(3) as the own funds requirement, calculated in accordance with paragraph1of this Article, multiplied by 12.5.",
+                            "obligation_type": "CALCULATION"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "309_6",
+                    "text": "[Note: This rule corresponds to Article 309 of theCRRas it applied immediately before revocation by theTreasury.]",
+                    "contains_conditional": false,
+                    "obligations": []
+                }
+            ],
+            "change_status": "unchanged"
+        },
+        {
+            "source_id": "PRA_CRR3_SACCR",
+            "regulation": "CRR3",
+            "article_number": "310",
+            "article_title": "Article 310 Own Funds Requirements for Unfunded Contributions to the Default Fund of a QCCP",
+            "source_url": "https://www.prarulebook.co.uk/pra-rules/counterparty-credit-risk-crr/13-02-2026",
+            "effective_date": "13-02-2026",
+            "version_hash": "90f55d0e00098affc7fc39d1f661dea49e6ae736c47fd3c3caba581591763ffc",
+            "clauses": [
+                {
+                    "clause_id": "310_1",
+                    "text": "An institution shall apply a 0% risk weight to its unfunded contributions to the default fund of a QCCP.",
+                    "contains_conditional": false,
+                    "obligations": [
+                        {
+                            "obligation_text": "An institution shall apply a 0% risk weight to its unfunded contributions to the default fund of a QCCP.",
+                            "obligation_type": "GENERAL"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "310_2",
+                    "text": "[Note: This rule corresponds to Article 310 of theCRRas it applied immediately before revocation by theTreasury.]",
+                    "contains_conditional": false,
+                    "obligations": []
+                }
+            ],
+            "change_status": "unchanged"
+        },
+        {
+            "source_id": "PRA_CRR3_SACCR",
+            "regulation": "CRR3",
+            "article_number": "311",
+            "article_title": "Article 311 Own Funds Requirements for Exposures to CCPs that Cease to Meet Certain Conditions",
+            "source_url": "https://www.prarulebook.co.uk/pra-rules/counterparty-credit-risk-crr/13-02-2026",
+            "effective_date": "13-02-2026",
+            "version_hash": "56091fe683fd55d571778ef87ae4c9625ab129895444ae3df33dd3237bc8de2f",
+            "clauses": [
+                {
+                    "clause_id": "311_1",
+                    "text": "Institutions shall apply the treatment set out in this Article where it has become known to them, following a public announcement or notification from the competent authority of a CCP used by those institutions or from that CCP itself, that the CCP will no longer comply with the conditions for authorisation or recognition, as applicable.",
+                    "contains_conditional": true,
+                    "obligations": [
+                        {
+                            "obligation_text": "Institutions shall apply the treatment set out in this Article where it has become known to them, following a public announcement or notification from the competent authority of a CCP used by those institutions or from that CCP itself, that the CCP will no longer comply with the conditions for authorisation or recognition, as applicable.",
+                            "obligation_type": "GENERAL"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "311_2",
+                    "text": "Where the condition set out inparagraph 1is met, institutions shall, within three months of becoming aware of the circumstance referred to therein, do the following with respect to their exposures to that CCP:",
+                    "contains_conditional": true,
+                    "obligations": [
+                        {
+                            "obligation_text": "Where the condition set out inparagraph 1is met, institutions shall, within three months of becoming aware of the circumstance referred to therein, do the following with respect to their exposures to that CCP:",
+                            "obligation_type": "GENERAL"
+                        }
+                    ]
+                },
+                {
+                    "clause_id": "311_3",
+                    "text": "[Note: This rule corresponds to Article 311 of theCRRas it applied immediately before revocation by theTreasury.]",
+                    "contains_conditional": false,
+                    "obligations": []
+                },
+                {
+                    "clause_id": "311_4",
+                    "text": "An issue occurred trying to convert/download the requested PDF.",
+                    "contains_conditional": false,
+                    "obligations": []
+                }
+            ],
+            "change_status": "unchanged"
+        }
+    ]
+}

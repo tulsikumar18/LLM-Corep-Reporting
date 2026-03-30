@@ -1,0 +1,6 @@
+sources:
+  - name: PRA_CRR3_SACCR
+    base_url: https://www.prarulebook.co.uk/pra-rules/counterparty-credit-risk-crr/13-02-2026
+    risk_type: CCR
+    jurisdiction: UK
+    regulation: CRR3

@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+requests
+beautifulsoup4
+pdfplumber
+pyyaml
+neo4j
+pydantic
+python-dotenv
+playwright
+openpyxl
